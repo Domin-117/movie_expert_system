@@ -1,0 +1,159 @@
+{
+  "ui": {
+    "title": "Movie Recommendation Expert System",
+    "submit_button": "Next",
+    "restart_button": "Start Over",
+    "result_prefix": "Recommended movie:",
+    "result_prefix_many": "Recommended movies:",
+    "error_title": "Error loading files",
+    "selection_title": "Selection required",
+    "select_one": "Please select an option.",
+    "select_many": "Please select at least one option."
+  },
+  "questions": {
+    "genre": "What are you in the mood for? (select one or more)",
+    "doc_topic": "What should your documentary be about? (select one or more)",
+    "horror_style": "What kind of horror do you want?",
+    "subtitles": "Do subtitles bother you?",
+    "seen_terminator": "Have you seen The Terminator?",
+    "war_movie": "How about a war movie?",
+    "western": "Horses, boots and 10-gallon hats?",
+    "western_style": "You want to go oldschool or keep it fresh?",
+    "serious_action": "Do you want to keep it serious?",
+    "action_era": "Set in the future or present day?",
+    "pain_or_paint": "Pain or Paint?",
+    "drama_with_laughter": "Do you want some drama with your laughter?",
+    "singing": "Do you mind it when people break out singing?",
+    "wordplay": "Do you find clever wordplay entertaining?",
+    "adverse_bw": "Are you adverse to black and white?",
+    "paul_newman": "Do you love Paul Newman? Do you want to?",
+    "great_or_legend": "Do you want to watch something great, or legendary?",
+    "gritty_or_pretty": "Gritty or pretty?",
+    "quirky_indie": "Slow-paced quirky romantic indie?",
+    "lewd_humor": "Do you like your humor to be more or less lewd?",
+    "firefly_fan": "Were you a fan of Firefly?",
+    "kids_leads": "Do you like main roles to be played by kids?",
+    "thrills_adventure": "Want some thrills with your adventure?",
+    "diatribes": "Do you enjoy diatribes entirely unrelated to the plot?",
+    "upset_drugs": "Are you upset by seeing drug use?",
+    "mob_story": "Mob story?",
+    "hip_hop": "Do you love hip-hop?",
+    "cruise_or_damon": "Tom Cruise or Matt Damon?",
+    "brutal_scene": "Hypothetically: would a long brutal rape scene ruin your night?",
+    "seen_dragon_tattoo": "Have you seen the original Girl with the Dragon Tattoo?",
+    "seen_played_with_fire": "Have you seen The Girl Who Played with Fire?",
+    "completely_confused": "Do you want to be completely confused?",
+    "keep_mellow": "Keep it mellow?"
+  },
+  "options": {
+    "_common": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "genre": {
+      "action": "Action",
+      "documentary": "Documentary",
+      "horror": "Horror",
+      "comedy": "Comedy",
+      "adventure": "Adventure",
+      "crime": "Crime",
+      "romance": "Romance",
+      "thriller": "Thriller / drama"
+    },
+    "doc_topic": {
+      "snowboard": "Snowboarding",
+      "rock": "Maximum rock",
+      "street": "Street culture",
+      "religion": "Religion",
+      "woody_allen": "Woody Allen",
+      "other": "Something else (nature, adventure...)"
+    },
+    "horror_style": {
+      "chainsaw": "A blood-soaked chainsaw",
+      "classic_new": "Three parts classic horror, one part something new",
+      "asylums": "Abandoned asylums",
+      "other": "Surprise me"
+    },
+    "subtitles": {
+      "bothers": "Yes, they do",
+      "fine": "No, they don't"
+    },
+    "western_style": {
+      "old": "Old",
+      "fresh": "Fresh"
+    },
+    "action_era": {
+      "now": "Now",
+      "future": "Future"
+    },
+    "pain_or_paint": {
+      "pain": "Pain",
+      "paint": "Paint"
+    },
+    "great_or_legend": {
+      "great": "Great",
+      "legend": "Legend"
+    },
+    "gritty_or_pretty": {
+      "pretty": "Pretty",
+      "gritty": "Gritty"
+    },
+    "lewd_humor": {
+      "more": "More",
+      "less": "Less"
+    },
+    "cruise_or_damon": {
+      "tom": "Tom",
+      "matt": "Matt"
+    }
+  },
+  "movies": {
+    "terminator_2": "Terminator 2: Judgment Day",
+    "black_hawk_down": "Black Hawk Down",
+    "once_upon_a_time_in_the_west": "Once Upon a Time in the West",
+    "true_grit": "True Grit",
+    "top_gun": "Top Gun",
+    "shooter": "Shooter",
+    "aeon_flux": "Aeon Flux",
+    "art_of_flight": "Art of Flight",
+    "year_of_the_horse": "Year of the Horse",
+    "bones_brigade": "Bones Brigade: An Autobiography",
+    "exit_through_the_gift_shop": "Exit Through the Gift Shop",
+    "religulous": "Religulous",
+    "woody_allen_doc": "Woody Allen: A Documentary",
+    "grizzly_man": "Grizzly Man",
+    "man_on_wire": "Man on Wire",
+    "the_evil_dead": "The Evil Dead",
+    "cabin_in_the_woods": "Cabin in the Woods",
+    "session_9": "Session 9",
+    "insidious": "Insidious",
+    "happy_gilmore": "Happy Gilmore",
+    "duck_soup": "Duck Soup",
+    "ferris_bueller": "Ferris Bueller's Day Off",
+    "slap_shot": "Slap Shot",
+    "butch_cassidy": "Butch Cassidy and the Sundance Kid",
+    "trainspotting": "Trainspotting",
+    "lost_in_translation": "Lost in Translation",
+    "big_fish": "Big Fish",
+    "clerks": "Clerks",
+    "manhattan": "Manhattan",
+    "serenity": "Serenity",
+    "star_trek_2": "Star Trek II: The Wrath of Khan",
+    "super_8": "Super 8",
+    "hunger_games": "The Hunger Games",
+    "reservoir_dogs": "Reservoir Dogs",
+    "millers_crossing": "Miller's Crossing",
+    "clay_pigeons": "Clay Pigeons",
+    "hustle_and_flow": "Hustle & Flow",
+    "traffic": "Traffic",
+    "vanilla_sky": "Vanilla Sky",
+    "good_will_hunting": "Good Will Hunting",
+    "girl_with_dragon_tattoo": "The Girl with the Dragon Tattoo",
+    "girl_who_played_with_fire": "The Girl Who Played with Fire",
+    "girl_who_kicked_hornets_nest": "The Girl Who Kicked the Hornets' Nest",
+    "pi": "Pi",
+    "tomboy": "Tomboy",
+    "midnight_cowboy": "Midnight Cowboy",
+    "the_machinist": "The Machinist"
+  }
+}
